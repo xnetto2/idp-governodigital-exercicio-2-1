@@ -60,3 +60,4 @@ O cidadão depende da JMU e do STM para obter informação pública confiável, 
 
 A consulta processual pública no e-Proc/JMU é um serviço de governo digital essencial para publicidade judicial, controle social e redução de custos de atendimento. Sua efetividade depende menos da simples existência do sistema e mais da articulação entre atores jurídicos, administrativos, tecnológicos e usuários externos. A principal melhoria seria desenhar a jornada do ponto de vista do cidadão interessado: entrada única, orientação clara, glossário jurídico, acessibilidade forte, proteção de dados por padrão e canais de atendimento visíveis quando a autosserviço falhar.
 
+

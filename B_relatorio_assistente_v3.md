@@ -46,3 +46,4 @@ Indicadores recomendados: taxa de sucesso de busca, percentual de buscas sem res
 
 A consulta processual pública no e-Proc/JMU é um serviço essencial de transparência judicial, mas sua qualidade depende da coordenação entre cidadão, JMU/STM, unidades judiciárias, servidores, agentes processuais, sistemas, TI, controle, LGPD e canais de suporte. A principal conclusão é que o serviço deve ser tratado como uma jornada integrada: informação correta, linguagem cidadã, segurança, proteção de dados, acessibilidade e atendimento humano precisam funcionar em conjunto. Sem essa coordenação, o sistema pode existir formalmente, mas continuar difícil, arriscado ou insuficiente para quem precisa exercer seu direito de acesso à informação judicial.
 
+

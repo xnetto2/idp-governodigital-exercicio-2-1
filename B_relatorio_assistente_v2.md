@@ -50,3 +50,4 @@ Indicadores úteis incluem taxa de sucesso da busca, tempo médio para localizar
 
 A consulta processual pública no e-Proc/JMU é um serviço relevante de governo digital, mas sua efetividade depende da articulação entre atores jurídicos, administrativos, técnicos, regulatórios e usuários externos. A versão aprimorada do mapa mostra que o problema não é apenas disponibilizar uma busca online: é garantir uma jornada compreensível, segura, acessível, auditável e coerente entre canais. O serviço deve equilibrar publicidade processual, proteção de dados, segurança operacional e linguagem cidadã, com responsabilidades claras e métricas capazes de orientar melhoria contínua.
 
+
